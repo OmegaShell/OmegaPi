@@ -2,6 +2,14 @@
   <img src="assets/omega-pi.svg" alt="OmegaPi logo" width="120" />
 </p>
 
+<!-- omega-product-overview -->
+# Ω.Π — OmegaPi
+
+Multi-chain RPC and node access. Current source baseline: eRPC. Independent chain support must be validated.
+
+---
+<!-- end omega-product-overview -->
+
 <p align="center">
   <img src="https://i.imgur.com/sa4MhlS.png" alt="eRPC Hero" />
 </p>
