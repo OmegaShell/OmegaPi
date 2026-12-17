@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/omega-pi.svg" alt="OmegaPi logo" width="120" />
+</p>
+
+<p align="center">
   <img src="https://i.imgur.com/sa4MhlS.png" alt="eRPC Hero" />
 </p>
 
