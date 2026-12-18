@@ -5,7 +5,32 @@
 <!-- omega-product-overview -->
 # Ω.Π — OmegaPi
 
-Multi-chain RPC and node access. Current source baseline: eRPC. Independent chain support must be validated.
+### Multi-Blockchain RPC Infrastructure
+
+OmegaPi is the foundational blockchain connectivity layer of OmegaShell, designed to provide unified access to public blockchain networks through RPC interfaces.
+
+## Capabilities & Development Goals
+
+- Multi-blockchain RPC access
+- Node and upstream provider management
+- Request routing and load balancing
+- Failover and caching
+- Network availability and performance monitoring
+- Self-hosted and managed RPC infrastructure.
+
+## Ecosystem Integration
+
+OmegaPi provides blockchain connectivity for Omega AI, Explorer, Analytics, Wallets and other Omega services.
+
+## Current Status
+
+Infrastructure integration and network-specific validation.
+
+## Origin & License
+
+Built upon [eRPC](https://github.com/erpc/erpc) (Apache-2.0). Network coverage and Omega-specific integrations are evaluated independently from upstream capabilities.
+
+[OmegaShell ecosystem](https://github.com/OmegaShell)
 
 ---
 <!-- end omega-product-overview -->
