@@ -8,27 +8,23 @@
 
 OmegaPi is the foundational blockchain connectivity layer of OmegaShell, designed to provide unified access to public blockchain networks through RPC interfaces.
 
-<!-- omega-readiness-v1 -->
+<!-- omega-maturity-v2 -->
 
 ## Development at a glance
 
-**Running R&D infrastructure** · ■■■□□ **3/5** · updated 2026-12-21
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-4.svg" width="156" alt="Service — 4/6"/> **Service · 4/6** — RPC service running
 
-eRPC is running and the existing Pi page responds; network coverage and access/billing integration need acceptance tests.
+Existing eRPC gateway returned Ethereum chain ID 0x1 on a read-only JSON-RPC call. Network coverage, access and metering need further validation.
 
 **Source strategy:** Selected foundation: [eRPC](https://github.com/erpc/erpc).
 
-**Next release gate:** Preserve working eRPC; verify network coverage, authenticated access and metering.
+**Next step:** Preserve working eRPC; verify network coverage, authenticated access and metering.
 
-<details><summary>How to read readiness</summary>
+**Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
 
-R&D publication on rpcnode.ir is independent of commercial deployment approval.
-
-</details>
-
-<!-- end omega-readiness-v1 -->
+<!-- end omega-maturity-v2 -->
 
 ## Capabilities & Development Goals
 
