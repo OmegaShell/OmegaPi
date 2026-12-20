@@ -8,6 +8,28 @@
 
 OmegaPi is the foundational blockchain connectivity layer of OmegaShell, designed to provide unified access to public blockchain networks through RPC interfaces.
 
+<!-- omega-readiness-v1 -->
+
+## Development at a glance
+
+**Running R&D infrastructure** · ■■■□□ **3/5** · updated 2026-12-21
+
+eRPC is running and the existing Pi page responds; network coverage and access/billing integration need acceptance tests.
+
+**Source strategy:** Selected foundation: [eRPC](https://github.com/erpc/erpc).
+
+**Next release gate:** Preserve working eRPC; verify network coverage, authenticated access and metering.
+
+<details><summary>How to read readiness</summary>
+
+Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+
+R&D publication on rpcnode.ir is independent of commercial deployment approval.
+
+</details>
+
+<!-- end omega-readiness-v1 -->
+
 ## Capabilities & Development Goals
 
 - Multi-blockchain RPC access
