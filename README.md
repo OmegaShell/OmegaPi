@@ -12,13 +12,13 @@ OmegaPi is the foundational blockchain connectivity layer of OmegaShell, designe
 
 ## Development at a glance
 
-<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-4.svg" width="156" alt="Service — 4/6"/> **Service · 4/6** — RPC service running
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-5.svg" width="156" alt="Plugin — 5/6"/> **Plugin · 5/6** — RPC plugin in Omega AI
 
-Existing eRPC gateway returned Ethereum chain ID 0x1 on a read-only JSON-RPC call. Network coverage, access and metering need further validation.
+A prior end-to-end Omega chat TRON balance query was confirmed by the operator. On 2026-12-21 the registered get_wallet_balance executor independently returned ok=true from Omega eRPC. The API and integration with Omega AI are demonstrated. External MCP discovery and execution remain unverified.
 
 **Source strategy:** Selected foundation: [eRPC](https://github.com/erpc/erpc).
 
-**Next step:** Preserve working eRPC; verify network coverage, authenticated access and metering.
+**Next step:** Validate MCP discovery and calls; extend network coverage and access/metering tests.
 
 **Commercial launch:** separate product-owner acceptance; not certified by this review.
 
