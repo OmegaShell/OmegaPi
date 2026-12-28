@@ -1,0 +1,24 @@
+{
+  "module": "OmegaPi",
+  "deployed_release": "omega-2026.12.29-r1",
+  "gateway_commit": "40cb36988748597c6a56a6f41dc75293a0ae3f5f",
+  "xi_commit": "17cab2bdd372a47ff85e16f4b1269292e87f1c3b",
+  "psi_rpc_graph_commit": "a65e0a94a18b9bae8c826d615ecaafcc6589363e",
+  "pi_native_fees_commit": "ed3f63354f338c0e2551a59e6b2609963cd64af7",
+  "files": {
+    "release/rpcnode-ir/pi/index.html": "cb74c5dc754661ce9967980b2782e1fea7a0b35b37133b1158001faf3ba0fe76",
+    "release/rpcnode-ir/pi/locale.js": "53608be3643801ea43801feb6d32139dd62ccf17330dc4d673ab2b04a79bb697",
+    "release/rpcnode-ir/assets/omega-pi.svg": "46572a8fee10d35656566a9f4b8cb1f871df8756ea2808058e50acfc6caf7217",
+    "release/rpcnode-ir/assets/theme.js": "4f052c7847d281d22ea024188e180565c122efb91f61a8b6e4ed57adfe951c6e",
+    "release/rpcnode-ir/shared/omega-locale.js": "470d8eb37afd34e0db228f2919f24ffe8b64697160ad15567bad8e6b67e9c827",
+    "release/rpcnode-ir/shared/sidebar.js": "89d94945085ceae325793fd875211a32f9529f6a83fbc266fde67b04783c1a32",
+    "release/rpcnode-ir/shared/token-registry.js": "8c39ce8ad3aca0facd163f1439fd80e92caf207161e92fb493a6b4b8c43ac5ed",
+    "release/rpcnode-ir/assets/Comfortaa.ttf": "0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3",
+    "release/rpcnode-ir/assets/Comfortaa-OFL.txt": "bc85bae0b512b799bbfb2b916e4d0a34cfd963d09778cd783e248b479e67760a",
+    "release/rpcnode-ir/assets/Vazirmatn.ttf": "696249a2c74b39ffdef55de4df2809c5b639d3ff80d618d8160a095d2fd49dca",
+    "release/rpcnode-ir/assets/Vazirmatn-OFL.txt": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+    "ops/readonly-gateway/server.py": "56c159a811ee7103daec5257de800ba39d2daa02d72117c6fa991c1bf4807b45",
+    "release/rpcnode-ir/README.md": "2d1c3dd8c0e4127dcf6a04841c0f451bdd90f8b320345236a47b9cf11f36a0f4"
+  },
+  "notes": "Published static UI snapshot and owned read-only adapter; original immutable r1 tag retained. Runtime eRPC and native full node are existing dependencies; no secrets or chain data."
+}
