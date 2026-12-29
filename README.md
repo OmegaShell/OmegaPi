@@ -14,7 +14,11 @@ OmegaPi is the foundational blockchain connectivity layer of OmegaShell, designe
 
 <img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-6.svg" width="156" alt="MCP — 6/6"/> **MCP · 6/6** — Native RPC and real MCP calls
 
-Verified authenticated Chain Master 1.4.0 exposes public network status, block, balance and transaction methods through OmegaPi. Bitcoin native adapter now operates via bounded external Esplora sources; TRON head may be stale, and each network has its own actual coverage.
+Verified authenticated Omega (Chain Commander) exposes public network status, block, balance and transaction methods through OmegaPi. Bitcoin native adapter now operates via bounded external Esplora sources; TRON head may be stale, and each network has its own actual coverage.
+
+The Omega private plugin 1.7.1 (15 skills, 34 tools, 14 configured networks) was exercised in fresh ChatGPT sessions on 2026-12-29. Native MCP Network Monitor rendered in ChatGPT; catalog, block paging, transaction and fee reads returned documented results. TRON freshness and exact external BTC aggregate limits remain explicit. The data API/adapter source is unchanged.
+
+[Connection guide](https://rpcnode.ir/mcp/) · API and UI coverage are network-specific.
 
 **Source strategy:** [eRPC](https://github.com/erpc/erpc) and [Bitcoin adapter r5](ops/bitcoin-native/).
 
