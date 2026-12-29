@@ -12,17 +12,17 @@ OmegaPi is the foundational blockchain connectivity layer of OmegaShell, designe
 
 ## Development at a glance
 
-<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-5.svg" width="156" alt="Plugin — 5/6"/> **Plugin · 5/6** — RPC plugin in Omega AI
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-6.svg" width="156" alt="MCP — 6/6"/> **MCP · 6/6** — Native RPC and real MCP calls
 
-A prior end-to-end Omega chat TRON balance query was confirmed by the operator. On 2026-12-21 the registered get_wallet_balance executor independently returned ok=true from Omega eRPC. The API and integration with Omega AI are demonstrated. External MCP discovery and execution remain unverified.
+Verified authenticated Chain Master 1.4.0 exposes public network status, block, balance and transaction methods through OmegaPi. Bitcoin native adapter now operates via bounded external Esplora sources; TRON head may be stale, and each network has its own actual coverage.
 
-**Source strategy:** Selected foundation: [eRPC](https://github.com/erpc/erpc).
+**Source strategy:** [eRPC](https://github.com/erpc/erpc) and [Bitcoin adapter r5](ops/bitcoin-native/).
 
-**Next step:** Validate MCP discovery and calls; extend network coverage and access/metering tests.
+**Next step:** Maintain source freshness and method-by-method acceptance; no implied full node or complete synchronization.
 
 **Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-29
 
 <!-- end omega-maturity-v2 -->
 
